@@ -8,7 +8,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'https://tranzact-18qt.onrender.com/',
+        target: 'https://tranzact-18qt.onrender.com',
         changeOrigin: true,
         secure: false,
       },
