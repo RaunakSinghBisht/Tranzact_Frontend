@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create an Axios instance with defaults
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: import.meta.env.VITE_API_URL,
   withCredentials: true, // Crucial: This ensures the browser sends the httpOnly cookie with every request
   headers: {
     'Content-Type': 'application/json',

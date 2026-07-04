@@ -10,7 +10,7 @@ export default defineConfig({
       '/api': {
         target: 'https://tranzact-18qt.onrender.com',
         changeOrigin: true,
-        secure: false,
+        secure: true,
       },
     },
   },
